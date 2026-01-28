@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Course Bean -->
+    <bean id="c1" class="com.klu.Course">
+        <property name="coursename" value="FSAD-Spring Framework"/>
+        <property name="duration" value="6"/>
+    </bean>
+
+    <!-- Student Bean -->
+    <bean id="student" class="com.klu.Student">
+
+        <!-- Primitive + String -->
+        <property name="sid" value="102"/>
+        <property name="sname" value="Mahesh"/>
+        <property name="sgender" value="Male"/>
+
+        <!-- Wrapper Classes -->
+        <property name="sage" value="32"/>
+        <property name="smarks" value="99.5"/>
+
+        <!-- Array -->
+        <property name="fsubjects">
+            <list>
+                <value>Java</value>
+                <value>Spring</value>
+                <value>Hibernate</value>
+            </list>
+        </property>
+
+        <!-- List -->
+        <property name="sheronames">
+            <list>
+                <value>Mahesh Babu</value>
+                <value>Prabhas</value>
+                <value>Allu Arjun</value>
+            </list>
+        </property>
+
+        <!-- Set -->
+        <property name="sfriends">
+            <set>
+                <value>Ravi</value>
+                <value>Naresh</value>
+                <value>Suresh</value>
+            </set>
+        </property>
+
+        <!-- Map -->
+        <property name="semmarks">
+            <map>
+                <entry key="Sem1" value="85"/>
+                <entry key="Sem2" value="88"/>
+                <entry key="Sem3" value="90"/>
+            </map>
+        </property>
+
+        <!-- Non-Primitive Object -->
+        <property name="c1" ref="c1"/>
+
+    </bean>
+
+</beans>
